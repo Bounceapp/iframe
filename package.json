@@ -77,7 +77,7 @@
     "@storybook/react-native-web-vite": "10.6.9",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
-    "@testing-library/react-native": "14.1.0",
+    "@testing-library/react-native": "14.1.1",
     "@types/jest": "30.0.0",
     "@types/node": "22.20.7",
     "@types/react": "~19.3.0",
