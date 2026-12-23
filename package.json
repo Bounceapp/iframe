@@ -92,7 +92,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-native": "0.88.1",
-    "react-native-builder-bob": "0.44.1",
+    "react-native-builder-bob": "0.44.2",
     "react-native-web": "~0.21.4",
     "react-native-webview": "14.0.1",
     "release-it": "15.11.0",
