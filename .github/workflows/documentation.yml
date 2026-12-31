@@ -11,7 +11,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Setup mise
-        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5
+        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5
       - name: Setup pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
